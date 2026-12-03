@@ -164,6 +164,8 @@ site/                multilingual research page and browser demo
 - [awesome-pact](https://github.com/Balanov/awesome-pact) — implementations, merchants, adapters and writing about verifiable agent payments. Add yours in one line.
 
 
+- [how to check what an agent actually did](https://balanov.pro/verify-ai-agent/) - practical page on balanov.pro (in Russian)
+
 ## License
 
 Code and model weights: **Apache-2.0**. Synthetic dataset: **CC0-1.0**. Fork it, modify it, ship it. See [`LICENSE`](LICENSE) and [`data/LICENSE`](data/LICENSE).
