@@ -19,6 +19,18 @@
   </p>
 </div>
 
+**The problem.** Exit code 0 is not proof: a test command that collected zero tests also exits 0, and a green pipeline then means nothing.
+
+**What you get.**
+
+- A local semantic classifier for CLI tool calls - 197 KB, no model, no network.
+- Returns unknown when pytest collected nothing, instead of passing it.
+- Reads the actual outcome - the diff, the output, the exit code - not the claim.
+- Zero runtime dependencies, MIT, runs on the same machine as the test.
+- The verdict is explainable: it names the reason, not a score.
+- Usable in CI and on a laptop.
+
+
 <div align="center">
   <img src="docs/readme/demo.gif" alt="Actual Verdict prediction for pytest with zero collected tests: label unknown, confidence 0.999981, advisory true" width="100%">
   <p><sub>An actual local prediction; selected output fields are shown. Verdict reads the evidence rather than trusting the process exit code.</sub></p>
