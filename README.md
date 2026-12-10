@@ -15,7 +15,7 @@
     <a href="https://github.com/Balanov/verdict/releases/latest"><img src="https://img.shields.io/github/v/release/Balanov/verdict" alt="Latest release"></a>
     <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.10%2B-3776ab?logo=python&logoColor=white" alt="Python 3.10+"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-green.svg" alt="Apache-2.0 license"></a>
-    <a href="https://huggingface.co/BalanovAN/verdict"><img src="https://img.shields.io/badge/weights-Hugging%20Face-yellow?logo=huggingface&logoColor=white" alt="Model weights on Hugging Face"></a>
+    <a href="https://huggingface.co/BalanovAN/verdict"><img src="https://img.shields.io/badge/weights-Hugging%20Face-yellow?logo=huggingface&logoColor=white" alt="Model weights on Hugging Face"></a> <a href="https://github.com/Balanov/verdict"><img src="https://img.shields.io/github/stars/Balanov/verdict?style=social" alt="GitHub stars"></a>
   </p>
 </div>
 
@@ -65,6 +65,14 @@ Latency is the median of 576 predictions on Windows 11 / AMD64 / Python 3.12, in
 ## Install and run
 
 ```bash
+pip install verdict-tiny
+```
+
+The package ships the code, the 197 KB quantized model and the `verdict` command. Python 3.10+.
+
+From source:
+
+```bash
 git clone https://github.com/Balanov/verdict.git
 cd verdict
 python -m pip install .
@@ -108,6 +116,8 @@ Use `--stdout output.log`, `--stderr error.log`, and `--weights /path/to/verdict
 ### Browser demo
 
 The [project page](https://balanov.pro/research/verdict/) runs the same quantized weights in your browser. Logs are not uploaded.
+
+**Track it.** [Star the repository](https://github.com/Balanov/verdict) if the verdict is useful · [Releases](https://github.com/Balanov/verdict/releases) · [PyPI](https://pypi.org/project/verdict-tiny/) · [Browser demo](https://balanov.pro/research/verdict/)
 
 ## Output contract
 
