@@ -24,6 +24,14 @@ Verdict читает команду, код выхода, stdout и stderr и в
 Требуется Python 3.10+:
 
 ```bash
+pip install verdict-tiny
+```
+
+Пакет содержит код, квантованную модель 197 КБ и команду `verdict`.
+
+Из исходников:
+
+```bash
 git clone https://github.com/Balanov/verdict.git
 cd verdict
 python -m pip install .
@@ -109,5 +117,7 @@ python -m pip install -e '.[train,dev]'
 python training/train.py
 pytest -q
 ```
+
+**Следите за проектом.** [Поставьте звезду](https://github.com/Balanov/verdict), если инструмент полезен · [Релизы](https://github.com/Balanov/verdict/releases) · [PyPI](https://pypi.org/project/verdict-tiny/) · [Демо в браузере](https://balanov.pro/research/verdict/)
 
 Код и веса: [Apache-2.0](LICENSE). Синтетический набор данных: [CC0-1.0](data/LICENSE).
